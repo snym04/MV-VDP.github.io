@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BridgeVLA: Welcome</title>
-  <link rel="icon" href="./static/images/logo.png">
+  <title>MV-VDP: Welcome</title>
+  <link rel="icon" href="./static/images/MV-VPD_logo.png">
   <!-- Local Libraries and Stylesheets -->
   <link href="static/css/OverlayScrollbars.min.css" rel="stylesheet">
   <link href="static/css/all.min.css" rel="stylesheet">
@@ -22,6 +22,14 @@
     html, body {
       overflow: hidden;
     }
+    /* 替换背景图 */
+    #loading-screen,
+    #content {
+      background-image: url('static/images/Welcome.png') !important;
+      background-repeat: no-repeat !important;
+      background-size: cover !important;
+      background-position: center center !important;
+    }
     /* 预加载主页面的关键资源 */
     .preload {
       position: absolute;
@@ -38,8 +46,8 @@
 <body>
   <!-- 预加载主页面的关键资源 -->
   <div class="preload">
-    <img src="static/images/logo.png" alt="preload logo">
-    <img src="static/images/teaser.png" alt="preload teaser">
+    <img src="static/images/MV-VPD_logo.png" alt="preload logo">
+    <img src="static/images/overview.png" alt="preload teaser">
   </div>
 
   <script>
@@ -66,10 +74,9 @@
     <!-- Navbar Section -->
     <header class="header">
       <div class="header-top" style="top: 30%;">
-        <div class="logo" style="font-family: 'CustomFont', sans-serif; font-size: 15vw;">BridgeVLA</div>
+        <div class="logo" style="font-family: 'CustomFont', sans-serif; font-size: 15vw;">MV-VDP</div>
         <div class="please-scroll-2" style="top: 160%;">
-          <span id="reminder" style="font-size: 2vw;">Input-Output Alignment for Efficient 3D Manipulation </span>
-          <span id="reminder" style="font-size: 2vw;">Learning with Vision-Language Models </span>
+          <span id="reminder" style="font-size: 2vw;">A 3D Spatio-Temporal-Aware Video Action Model</span>
         </div>
       </div>
       <div class="please-scroll">

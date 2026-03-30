@@ -1,0 +1,164 @@
+{
+  "task_name": "button-press-topdown",
+  "eval_episodes": 25,
+  "episode_data": [
+    {
+      "episode_idx": 0,
+      "success_rate": true,
+      "traj_reward": 798.6452144117366,
+      "total_steps": 336
+    },
+    {
+      "episode_idx": 1,
+      "success_rate": true,
+      "traj_reward": 868.3082880354203,
+      "total_steps": 352
+    },
+    {
+      "episode_idx": 2,
+      "success_rate": true,
+      "traj_reward": 745.829674424784,
+      "total_steps": 297
+    },
+    {
+      "episode_idx": 3,
+      "success_rate": true,
+      "traj_reward": 700.5841465153999,
+      "total_steps": 309
+    },
+    {
+      "episode_idx": 4,
+      "success_rate": true,
+      "traj_reward": 1233.3005036161767,
+      "total_steps": 429
+    },
+    {
+      "episode_idx": 5,
+      "success_rate": true,
+      "traj_reward": 745.1329009191838,
+      "total_steps": 304
+    },
+    {
+      "episode_idx": 6,
+      "success_rate": true,
+      "traj_reward": 844.2251870199898,
+      "total_steps": 356
+    },
+    {
+      "episode_idx": 7,
+      "success_rate": true,
+      "traj_reward": 834.3287255933756,
+      "total_steps": 347
+    },
+    {
+      "episode_idx": 8,
+      "success_rate": true,
+      "traj_reward": 725.5975251975162,
+      "total_steps": 336
+    },
+    {
+      "episode_idx": 9,
+      "success_rate": true,
+      "traj_reward": 923.1735535497191,
+      "total_steps": 356
+    },
+    {
+      "episode_idx": 10,
+      "success_rate": true,
+      "traj_reward": 783.7465994213093,
+      "total_steps": 335
+    },
+    {
+      "episode_idx": 11,
+      "success_rate": true,
+      "traj_reward": 1033.8219352597457,
+      "total_steps": 384
+    },
+    {
+      "episode_idx": 12,
+      "success_rate": true,
+      "traj_reward": 1067.3221388171385,
+      "total_steps": 390
+    },
+    {
+      "episode_idx": 13,
+      "success_rate": true,
+      "traj_reward": 728.7726392234265,
+      "total_steps": 308
+    },
+    {
+      "episode_idx": 14,
+      "success_rate": true,
+      "traj_reward": 745.4427501830169,
+      "total_steps": 296
+    },
+    {
+      "episode_idx": 15,
+      "success_rate": true,
+      "traj_reward": 1112.97063258358,
+      "total_steps": 384
+    },
+    {
+      "episode_idx": 16,
+      "success_rate": true,
+      "traj_reward": 767.9533944642858,
+      "total_steps": 314
+    },
+    {
+      "episode_idx": 17,
+      "success_rate": false,
+      "traj_reward": 2620.5428097980425,
+      "total_steps": 610
+    },
+    {
+      "episode_idx": 18,
+      "success_rate": true,
+      "traj_reward": 784.887170718576,
+      "total_steps": 329
+    },
+    {
+      "episode_idx": 19,
+      "success_rate": true,
+      "traj_reward": 788.8455097108999,
+      "total_steps": 327
+    },
+    {
+      "episode_idx": 20,
+      "success_rate": false,
+      "traj_reward": 2633.187480310083,
+      "total_steps": 610
+    },
+    {
+      "episode_idx": 21,
+      "success_rate": true,
+      "traj_reward": 729.3191641339051,
+      "total_steps": 301
+    },
+    {
+      "episode_idx": 22,
+      "success_rate": true,
+      "traj_reward": 757.9049463808026,
+      "total_steps": 326
+    },
+    {
+      "episode_idx": 23,
+      "success_rate": true,
+      "traj_reward": 580.3162945759774,
+      "total_steps": 305
+    },
+    {
+      "episode_idx": 24,
+      "success_rate": true,
+      "traj_reward": 820.1071436744417,
+      "total_steps": 339
+    }
+  ],
+  "summary_statistics": {
+    "mean_traj_rewards": 974.9706531415412,
+    "mean_success_rates": 0.92,
+    "test_mean_score": 0.92,
+    "SR_test_L3": 0.92,
+    "SR_test_L5": 0.92,
+    "mean_total_steps": 359.2
+  }
+}
